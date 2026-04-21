@@ -1,0 +1,188 @@
+{
+  "common": {
+    "localeVi": "Vietnamese",
+    "localeEn": "English"
+  },
+  "marketing": {
+    "header": {
+      "pricing": "Pricing",
+      "login": "Log in",
+      "start": "Get started"
+    },
+    "footer": {
+      "tagline": "AI assistant for documents and content — clear quotas, secure payments via Stripe, VNPay, or crypto.",
+      "try": "Try free",
+      "login": "Log in",
+      "pricing": "Pricing"
+    },
+    "hero": {
+      "badge": "SaaS AI — 3-day trial, 5 free AI requests",
+      "sub": "Chat with PDFs, Word, Excel, and images; draft blogs, sales emails, and TikTok scripts from short prompts. Google sign-in, transparent quotas.",
+      "ctaTrial": "Start free trial",
+      "ctaPricing": "View pricing",
+      "trust1": "No card required to try",
+      "trust2": "Secure payments (Stripe / VNPay / Crypto)",
+      "trust3": "Data isolated per account"
+    },
+    "features": {
+      "sectionLabel": "Features",
+      "sectionTitle": "One platform, two strengths",
+      "sectionSub": "From document understanding to marketing copy — built for small teams that need speed.",
+      "coreTitle": "Full SaaS foundation",
+      "coreDesc": "Google OAuth, email/password, Stripe, VNPay, crypto, per-user token quotas.",
+      "coreBody": "3-day trial and 5 AI uses. Dashboard for plan, billing history, and password.",
+      "docTitle": "Document assistant",
+      "docDesc": "Upload, store, and chat grounded in file content.",
+      "docBody": "PDF, Word, Excel, images. Summarize and extract in one click.",
+      "contentTitle": "Content Creator",
+      "contentDesc": "Prompt library, smart forms, export Word/PDF.",
+      "contentBody": "Blogs, TikTok, sales emails… History saved for later.",
+      "stepsLabel": "How it works",
+      "stepsTitle": "Three steps to go",
+      "step1Title": "Sign up",
+      "step1Text": "Google or email — your trial account is ready in seconds.",
+      "step2Title": "Upload & ask",
+      "step2Text": "Upload files or pick a content template; AI responds in context.",
+      "step3Title": "Upgrade when ready",
+      "step3Text": "After trial, go Pro — international card (Stripe), VNPay, or crypto.",
+      "ctaTitle": "Ready to try on your own files?",
+      "ctaSub": "No sales call — sign up and use the app in your browser.",
+      "ctaPrimary": "Start for free",
+      "ctaSecondary": "Plan details"
+    }
+  },
+  "billing": {
+    "title": "Billing",
+    "hintStripe": "Pro plan — pay with international cards (Stripe). Your plan activates automatically after payment.",
+    "hintVnpay": "VNPay — domestic cards / QR / wallets (Vietnam). Amount in VND is set via environment.",
+    "hintCrypto": "Crypto — pay with BTC, ETH, USDT, etc. via NOWPayments. Priced in USD.",
+    "cardStripeTitle": "International card (Stripe)",
+    "cardStripeDesc": "Visa, Mastercard — monthly subscription.",
+    "cardVnpayTitle": "VNPay (Vietnam)",
+    "cardVnpayDesc": "Local payment methods for customers in Vietnam.",
+    "cardCryptoTitle": "Cryptocurrency",
+    "cardCryptoDesc": "NOWPayments — choose coin at checkout.",
+    "btnStripe": "Pay with Stripe",
+    "btnVnpay": "Pay with VNPay",
+    "btnCrypto": "Pay with Crypto",
+    "loading": "Redirecting...",
+    "footerInfo": "Configure VNPay / NOWPayments in .env — see .env.local.example."
+  },
+  "panel": {
+    "nav": {
+      "overview": "Overview",
+      "docChat": "Document assistant",
+      "contentGen": "Content Creator",
+      "settings": "Settings",
+      "admin": "Admin"
+    },
+    "signOut": "Sign out",
+    "language": {
+      "short": "Language",
+      "title": "Interface language",
+      "description": "Applies to the whole panel (menu, settings, dashboard). Stored in your browser cookie."
+    },
+    "upgrade": {
+      "trialEnded": "Your trial has ended (3 days or 5 uses). Upgrade to keep using AI.",
+      "noAccess": "Your account does not have access yet. Please upgrade to the $10/month plan.",
+      "cta": "Upgrade plan"
+    },
+    "dashboard": {
+      "title": "Overview",
+      "greeting": "Hello",
+      "hintMain": "Your control center: credits, subscription, and shortcuts to AI tools.",
+      "creditLabel": "Credits remaining",
+      "creditHint": "Unit: tokens (estimated from API), not USD.",
+      "creditTip": "Credits are used before your monthly token quota — useful when you run out of quota or during trial. This is not a wallet balance.",
+      "planTitle": "Current plan",
+      "planDesc": "Subscription & trial status",
+      "adminUnlimited": "Admin (unlimited) — test account, no quota/trial limits.",
+      "statusLabel": "Status:",
+      "trialEnds": "Trial ends:",
+      "trialRequests": "Trial uses left:",
+      "tokensUsed": "Tokens used (this period):",
+      "manageBilling": "Manage billing",
+      "toolsTitle": "Tools",
+      "toolsDesc": "Quick access",
+      "toolDocChat": "Document assistant",
+      "toolContentGen": "Content Creator",
+      "toolSettings": "Account settings",
+      "txsTitle": "Recent transactions",
+      "txsDesc": "Synced from Stripe / VNPay / Crypto via webhook",
+      "txsEmpty": "No transactions yet — after you pay for Pro, history will appear here."
+    },
+    "settings": {
+      "title": "Account settings",
+      "emailIntro": "Email:",
+      "hintAccount": "View credits, subscription, and change password — all in one place.",
+      "creditTitle": "Credits remaining",
+      "creditDesc": "Reserve tokens — used before your monthly quota when needed.",
+      "creditFootnote": "This is not money in a wallet — admins may grant extra credits for events or support.",
+      "planTitle": "Plan & billing",
+      "planDesc": "Status:",
+      "openBilling": "Open billing",
+      "passwordTitle": "Change password",
+      "passwordDesc": "For accounts registered with email and password."
+    },
+    "password": {
+      "labelNew": "New password",
+      "submit": "Change password",
+      "saving": "Saving...",
+      "errMin": "Password must be at least 6 characters",
+      "success": "Password updated"
+    },
+    "docChat": {
+      "pageTitle": "Document assistant",
+      "pageHint": "Upload PDF, Word, Excel, or images, then chat or use summarize / extract above — AI answers only from the selected file.",
+      "docTitle": "Documents",
+      "upload": "Choose file (PDF, Word, Excel, image)",
+      "noFile": "Select a file",
+      "summary5": "5-bullet summary",
+      "paymentTerms": "Payment terms",
+      "emptyChat": "Ask about the selected file, or use summarize / extract above for quick results.",
+      "placeholder": "Ask about the file...",
+      "send": "Send",
+      "toastUploadOk": "Uploaded",
+      "toastUploadFail": "Upload failed",
+      "toastQuota": "No uses left or upgrade required.",
+      "toastUpgrade": "Upgrade to continue.",
+      "toastError": "Error"
+    },
+    "contentGen": {
+      "pageTitle": "Content Creator",
+      "pageHint": "Three quick steps: pick a content type → add a few hints → AI drafts for you — then edit and export Word / PDF when you are happy.",
+      "historyLink": "Content history",
+      "libraryTitle": "Template library",
+      "libraryDesc": "Pick a tool and fill the form",
+      "selectPlaceholder": "Choose...",
+      "generate": "Generate with AI",
+      "generating": "Generating...",
+      "resultTitle": "Output",
+      "resultDesc": "Edit, preview, copy, or export",
+      "word": "Word",
+      "pdf": "PDF",
+      "outputPlaceholder": "AI output appears here (simple HTML allowed).",
+      "toastUpgrade": "Upgrade required.",
+      "toastSuccess": "Content generated",
+      "toastError": "Error",
+      "toastFillRequired": "Please fill in all required fields (marked with *).",
+      "step1": "Template",
+      "step2": "Details",
+      "step3": "Output",
+      "sectionPick": "1. Choose content type",
+      "sectionForm": "2. Tell the AI what you need",
+      "sectionResult": "3. Your draft",
+      "resultEmptyTitle": "Ready when you are",
+      "resultEmptyBody": "After you click \"Generate with AI\", your draft appears here. Edit the text, preview formatting, copy, or download Word / PDF.",
+      "copy": "Copy",
+      "copied": "Copied",
+      "tabEdit": "Edit text",
+      "tabPreview": "Preview"
+    },
+    "contentHistory": {
+      "title": "Content history",
+      "createNew": "Create new",
+      "empty": "No items yet."
+    }
+  }
+}

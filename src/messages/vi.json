@@ -1,0 +1,188 @@
+{
+  "common": {
+    "localeVi": "Tiếng Việt",
+    "localeEn": "English"
+  },
+  "marketing": {
+    "header": {
+      "pricing": "Bảng giá",
+      "login": "Đăng nhập",
+      "start": "Bắt đầu"
+    },
+    "footer": {
+      "tagline": "Trợ lý AI cho tài liệu và sáng tạo nội dung — gọn gàng, minh bạch quota, thanh toán Stripe / VNPay / Crypto.",
+      "try": "Dùng thử",
+      "login": "Đăng nhập",
+      "pricing": "Bảng giá"
+    },
+    "hero": {
+      "badge": "SaaS AI — trial 3 ngày, 5 lượt hỏi miễn phí",
+      "sub": "Chat với PDF, Word, Excel và ảnh; tạo blog, email bán hàng, script TikTok chỉ với vài dòng gợi ý. Đăng nhập Google, gói rõ ràng, quota token minh bạch.",
+      "ctaTrial": "Dùng thử miễn phí",
+      "ctaPricing": "Xem bảng giá",
+      "trust1": "Không cần thẻ để dùng thử",
+      "trust2": "Thanh toán an toàn (Stripe / VNPay / Crypto)",
+      "trust3": "Dữ liệu tách theo tài khoản"
+    },
+    "features": {
+      "sectionLabel": "Tính năng",
+      "sectionTitle": "Một nền tảng, hai mũi nhọn",
+      "sectionSub": "Từ đọc hiểu tài liệu đến viết nội dung marketing — thiết kế cho đội nhóm nhỏ cần tốc độ.",
+      "coreTitle": "Nền tảng SaaS đầy đủ",
+      "coreDesc": "Google OAuth, email/mật khẩu, Stripe, VNPay, Crypto, quota token theo user.",
+      "coreBody": "Trial 3 ngày và 5 lượt AI. Dashboard theo dõi gói, lịch sử giao dịch và đổi mật khẩu.",
+      "docTitle": "Trợ lý tài liệu",
+      "docDesc": "Upload, lưu trữ, chat đúng theo nội dung file.",
+      "docBody": "PDF, Word, Excel, ảnh. Tóm tắt và trích xuất nhanh — một cú click.",
+      "contentTitle": "Content Creator",
+      "contentDesc": "Thư viện mẫu, form thông minh, xuất Word/PDF.",
+      "contentBody": "Blog, TikTok, email sale… Lưu lịch sử bài viết để tìm lại sau.",
+      "stepsLabel": "Cách hoạt động",
+      "stepsTitle": "Ba bước là vào việc",
+      "step1Title": "Đăng ký",
+      "step1Text": "Google hoặc email — vài giây là có tài khoản trial.",
+      "step2Title": "Tải & hỏi",
+      "step2Text": "Upload file hoặc chọn mẫu content, AI phản hồi theo ngữ cảnh.",
+      "step3Title": "Nâng cấp khi cần",
+      "step3Text": "Hết trial thì Pro — thẻ quốc tế (Stripe), VNPay hoặc crypto.",
+      "ctaTitle": "Sẵn sàng thử trên tài liệu của bạn?",
+      "ctaSub": "Không cần demo call — tạo tài khoản và dùng thử ngay trong trình duyệt.",
+      "ctaPrimary": "Bắt đầu miễn phí",
+      "ctaSecondary": "Xem chi tiết gói"
+    }
+  },
+  "billing": {
+    "title": "Thanh toán",
+    "hintStripe": "Gói Pro — thanh toán qua thẻ quốc tế (Stripe). Sau khi trả tiền, gói được kích hoạt tự động.",
+    "hintVnpay": "VNPay — thẻ ATM nội địa / QR / ví (Việt Nam). Số tiền VNĐ cấu hình trong biến môi trường.",
+    "hintCrypto": "Crypto — thanh toán bằng coin (BTC, ETH, USDT…) qua NOWPayments. Giá theo USD.",
+    "cardStripeTitle": "Thẻ quốc tế (Stripe)",
+    "cardStripeDesc": "Visa, Mastercard — subscription hàng tháng.",
+    "cardVnpayTitle": "VNPay (Việt Nam)",
+    "cardVnpayDesc": "Thanh toán nội địa — phù hợp khách trong nước.",
+    "cardCryptoTitle": "Tiền mã hóa",
+    "cardCryptoDesc": "NOWPayments — chọn coin khi thanh toán.",
+    "btnStripe": "Thanh toán với Stripe",
+    "btnVnpay": "Thanh toán VNPay",
+    "btnCrypto": "Thanh toán Crypto",
+    "loading": "Đang chuyển...",
+    "footerInfo": "Cấu hình VNPay / NOWPayments trong .env — xem .env.local.example."
+  },
+  "panel": {
+    "nav": {
+      "overview": "Tổng quan",
+      "docChat": "Trợ lý tài liệu",
+      "contentGen": "Content Creator",
+      "settings": "Cài đặt",
+      "admin": "Admin"
+    },
+    "signOut": "Đăng xuất",
+    "language": {
+      "short": "Ngôn ngữ",
+      "title": "Ngôn ngữ giao diện",
+      "description": "Áp dụng cho toàn bộ panel (menu, cài đặt, dashboard). Lưu trong cookie trình duyệt."
+    },
+    "upgrade": {
+      "trialEnded": "Gói dùng thử đã hết (3 ngày hoặc 5 lượt). Nâng cấp để tiếp tục dùng AI.",
+      "noAccess": "Tài khoản chưa có quyền truy cập. Vui lòng nâng cấp gói $10/tháng.",
+      "cta": "Nâng cấp gói"
+    },
+    "dashboard": {
+      "title": "Tổng quan",
+      "greeting": "Xin chào",
+      "hintMain": "Đây là bảng điều khiển của bạn: xem credit, gói cước và lối tắt tới các công cụ AI.",
+      "creditLabel": "Credit còn lại",
+      "creditHint": "Đơn vị: token (ước lượng từ API), không phải USD.",
+      "creditTip": "Credit được trừ trước khi tính vào quota token tháng — rất hữu ích khi hết quota hoặc trong trial. Đây không phải số dư tiền trong ví.",
+      "planTitle": "Gói hiện tại",
+      "planDesc": "Trạng thái đăng ký & dùng thử",
+      "adminUnlimited": "Admin (unlimited) — tài khoản test, không trừ quota/trial.",
+      "statusLabel": "Trạng thái:",
+      "trialEnds": "Trial đến:",
+      "trialRequests": "Lượt trial còn:",
+      "tokensUsed": "Token đã dùng (kỳ này):",
+      "manageBilling": "Quản lý thanh toán",
+      "toolsTitle": "Công cụ",
+      "toolsDesc": "Vào nhanh các mũi nhọn",
+      "toolDocChat": "Trợ lý tài liệu",
+      "toolContentGen": "Content Creator",
+      "toolSettings": "Cài đặt tài khoản",
+      "txsTitle": "Lịch sử giao dịch gần đây",
+      "txsDesc": "Đồng bộ từ Stripe / VNPay / Crypto qua webhook",
+      "txsEmpty": "Chưa có giao dịch nào — khi bạn thanh toán gói Pro, lịch sử sẽ hiện ở đây."
+    },
+    "settings": {
+      "title": "Cài đặt tài khoản",
+      "emailIntro": "Email:",
+      "hintAccount": "Tại đây bạn xem credit, gói cước và đổi mật khẩu — mọi thứ gọn trong một chỗ.",
+      "creditTitle": "Credit còn lại",
+      "creditDesc": "Token dự phòng — trừ trước quota tháng khi cần.",
+      "creditFootnote": "Số này không phải tiền trong ví — admin có thể tặng thêm credit khi có sự kiện hoặc hỗ trợ bạn nhé.",
+      "planTitle": "Gói & thanh toán",
+      "planDesc": "Trạng thái:",
+      "openBilling": "Mở trang thanh toán",
+      "passwordTitle": "Đổi mật khẩu",
+      "passwordDesc": "Áp dụng cho tài khoản đăng ký bằng email."
+    },
+    "password": {
+      "labelNew": "Mật khẩu mới",
+      "submit": "Đổi mật khẩu",
+      "saving": "Đang lưu...",
+      "errMin": "Mật khẩu tối thiểu 6 ký tự",
+      "success": "Đã cập nhật mật khẩu"
+    },
+    "docChat": {
+      "pageTitle": "Trợ lý tài liệu",
+      "pageHint": "Tải PDF, Word, Excel hoặc ảnh lên, rồi chat hoặc dùng nút tóm tắt / trích xuất ở trên — AI chỉ trả lời dựa trên file bạn đã chọn.",
+      "docTitle": "Tài liệu",
+      "upload": "Chọn file (PDF, Word, Excel, ảnh)",
+      "noFile": "Chọn một file",
+      "summary5": "Tóm tắt 5 gạch",
+      "paymentTerms": "Điều khoản thanh toán",
+      "emptyChat": "Hỏi AI về nội dung file đã chọn, hoặc bấm nút tóm tắt / trích xuất phía trên để có kết quả nhanh.",
+      "placeholder": "Hỏi theo nội dung file...",
+      "send": "Gửi",
+      "toastUploadOk": "Đã tải lên",
+      "toastUploadFail": "Upload thất bại",
+      "toastQuota": "Hết lượt hoặc cần nâng cấp gói.",
+      "toastUpgrade": "Nâng cấp gói để tiếp tục.",
+      "toastError": "Lỗi"
+    },
+    "contentGen": {
+      "pageTitle": "Content Creator",
+      "pageHint": "Ba bước đơn giản: chọn loại nội dung → điền vài dòng gợi ý → AI soạn thảo — bạn chỉnh sửa và xuất Word / PDF khi ưng ý.",
+      "historyLink": "Lịch sử bài viết",
+      "libraryTitle": "Thư viện mẫu",
+      "libraryDesc": "Chọn công cụ và điền form",
+      "selectPlaceholder": "Chọn...",
+      "generate": "Tạo với AI",
+      "generating": "Đang tạo...",
+      "resultTitle": "Kết quả",
+      "resultDesc": "Chỉnh sửa, xem trước, sao chép hoặc xuất file",
+      "word": "Word",
+      "pdf": "PDF",
+      "outputPlaceholder": "Nội dung AI sẽ hiện ở đây (có thể chứa HTML đơn giản).",
+      "toastUpgrade": "Cần nâng cấp gói.",
+      "toastSuccess": "Đã tạo nội dung",
+      "toastError": "Lỗi",
+      "toastFillRequired": "Vui lòng điền đủ các ô bắt buộc (có dấu *).",
+      "step1": "Chọn mẫu",
+      "step2": "Điền thông tin",
+      "step3": "Kết quả",
+      "sectionPick": "1. Chọn loại nội dung",
+      "sectionForm": "2. Thông tin cho AI",
+      "sectionResult": "3. Bản nháp của bạn",
+      "resultEmptyTitle": "Sẵn sàng tạo nội dung",
+      "resultEmptyBody": "Sau khi bấm \"Tạo với AI\", bản nháp sẽ hiện ở đây. Bạn có thể chỉnh sửa trực tiếp, xem trước định dạng, sao chép hoặc tải Word / PDF.",
+      "copy": "Sao chép",
+      "copied": "Đã sao chép",
+      "tabEdit": "Sửa văn bản",
+      "tabPreview": "Xem trước"
+    },
+    "contentHistory": {
+      "title": "Lịch sử Content",
+      "createNew": "Tạo mới",
+      "empty": "Chưa có bài nào."
+    }
+  }
+}
